@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Lee Jinhong">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050d18"/>
+      <stop offset="45%" stop-color="#0a2540"/>
+      <stop offset="100%" stop-color="#0e6f7f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glow2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0v26" fill="none" stroke="#7dd3fc" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#7dd3fc" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="260" fill="url(#bg)"/>
+  <rect width="880" height="260" fill="url(#grid)"/>
+  <rect x="560" y="0" width="320" height="260" fill="url(#dots)" opacity="0.55"/>
+  <circle cx="790" cy="20" r="200" fill="url(#glow)"/>
+  <circle cx="180" cy="250" r="180" fill="url(#glow2)"/>
+
+  <text x="850" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="82" fill="#38bdf8" fill-opacity="0.12" text-anchor="end">&lt;/&gt;</text>
+
+  <rect x="64" y="66" width="6" height="112" rx="3" fill="url(#bar)"/>
+
+  <text x="90" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7dd3fc" fill-opacity="0.75" letter-spacing="4">HELLO, WORLD</text>
+
+  <text x="88" y="164" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="52" font-weight="700" fill="#f8fafc" letter-spacing="1">李锦鸿</text>
+  <text x="238" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="30" fill="#7dd3fc" fill-opacity="0.85" letter-spacing="2">Lee</text>
+
+  <text x="90" y="196" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" fill="#5eead4" letter-spacing="2.5">写 Java 和 C，练算法，做能从零跑起来的界面</text>
+
+  <line x1="90" y1="218" x2="470" y2="218" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" fill="#93a9c4" letter-spacing="1.5">
+    <text x="90" y="240">Java</text>
+    <text x="140" y="240" fill="#38bdf8">·</text>
+    <text x="156" y="240">C</text>
+    <text x="180" y="240" fill="#38bdf8">·</text>
+    <text x="196" y="240">Swing</text>
+    <text x="256" y="240" fill="#38bdf8">·</text>
+    <text x="272" y="240">Algorithm</text>
+  </g>
+
+  <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12">
+    <rect x="656" y="140" width="82" height="27" rx="13.5" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="697" y="158" fill="#7dd3fc" text-anchor="middle">洛谷 / 蓝桥</text>
+    <rect x="748" y="140" width="82" height="27" rx="13.5" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-opacity="0.30"/>
+    <text x="789" y="158" fill="#67e8f9" text-anchor="middle">Swing</text>
+    <rect x="656" y="176" width="82" height="27" rx="13.5" fill="#2dd4bf" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.28"/>
+    <text x="697" y="194" fill="#5eead4" text-anchor="middle">数据结构</text>
+    <rect x="748" y="176" width="82" height="27" rx="13.5" fill="#2dd4bf" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.28"/>
+    <text x="789" y="194" fill="#5eead4" text-anchor="middle">Git</text>
+  </g>
+
+  <rect x="0" y="256" width="880" height="4" fill="url(#bar)" fill-opacity="0.6"/>
+</svg>
