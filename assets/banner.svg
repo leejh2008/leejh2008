@@ -1,70 +1,164 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Lee Jinhong">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="Lee Jinhong — leejh2008">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050d18"/>
-      <stop offset="45%" stop-color="#0a2540"/>
-      <stop offset="100%" stop-color="#0e6f7f"/>
+      <stop offset="0%" stop-color="#050a12"/>
+      <stop offset="45%" stop-color="#0a1b2a"/>
+      <stop offset="100%" stop-color="#0c2a30"/>
     </linearGradient>
-    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#7dd3fc"/>
-      <stop offset="50%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#2dd4bf"/>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4fc3d9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4fc3d9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7e0a8"/>
+      <stop offset="55%" stop-color="#e0ae45"/>
+      <stop offset="100%" stop-color="#a97c22"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <linearGradient id="goldFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8b84b" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#e8b84b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#e8b84b" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="glow2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    <linearGradient id="stoneGold" x1="30%" y1="18%" x2="72%" y2="88%">
+      <stop offset="0%" stop-color="#fbeecb"/>
+      <stop offset="48%" stop-color="#e0ae45"/>
+      <stop offset="100%" stop-color="#8d6a18"/>
     </linearGradient>
-    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
-      <path d="M26 0H0v26" fill="none" stroke="#7dd3fc" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1.2" fill="#7dd3fc" fill-opacity="0.18"/>
-    </pattern>
+    <linearGradient id="stoneCyan" x1="30%" y1="18%" x2="72%" y2="88%">
+      <stop offset="0%" stop-color="#e4f6ff"/>
+      <stop offset="48%" stop-color="#63c6e8"/>
+      <stop offset="100%" stop-color="#1f637f"/>
+    </linearGradient>
+    <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2030"/>
+      <stop offset="100%" stop-color="#091320"/>
+    </linearGradient>
   </defs>
 
-  <rect width="880" height="260" fill="url(#bg)"/>
-  <rect width="880" height="260" fill="url(#grid)"/>
-  <rect x="560" y="0" width="320" height="260" fill="url(#dots)" opacity="0.55"/>
-  <circle cx="790" cy="20" r="200" fill="url(#glow)"/>
-  <circle cx="180" cy="250" r="180" fill="url(#glow2)"/>
+  <rect width="880" height="320" fill="url(#bg)"/>
+  <ellipse cx="800" cy="0" rx="320" ry="230" fill="url(#goldGlow)"/>
+  <ellipse cx="10" cy="320" rx="270" ry="210" fill="url(#cyanGlow)"/>
 
-  <text x="850" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="82" fill="#38bdf8" fill-opacity="0.12" text-anchor="end">&lt;/&gt;</text>
+  <path d="M10 314 C 180 288, 340 330, 500 306 S 740 282, 872 310" fill="none" stroke="#e8b84b" stroke-opacity="0.11" stroke-width="1.5"/>
+  <path d="M10 320 C 200 296, 360 336, 520 312 S 750 292, 872 318" fill="none" stroke="#4fc3d9" stroke-opacity="0.09" stroke-width="1"/>
 
-  <rect x="64" y="66" width="6" height="112" rx="3" fill="url(#bar)"/>
+  <rect x="36" y="12" width="808" height="296" rx="28" fill="none" stroke="#e8b84b" stroke-opacity="0.10" stroke-width="1"/>
+  <rect x="40" y="16" width="800" height="288" rx="24" fill="#08101b" fill-opacity="0.95" stroke="#e8b84b" stroke-opacity="0.34" stroke-width="1.3"/>
+  <rect x="40" y="16" width="800" height="24" rx="24" fill="#0d1826" fill-opacity="0.94"/>
+  <rect x="40" y="30" width="800" height="26" fill="#0d1826" fill-opacity="0.94"/>
+  <line x1="40" y1="56" x2="840" y2="56" stroke="#e8b84b" stroke-opacity="0.16" stroke-width="1"/>
 
-  <text x="90" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#7dd3fc" fill-opacity="0.75" letter-spacing="4">HELLO, WORLD</text>
+  <circle cx="68" cy="36" r="5.5" fill="#e8b84b" fill-opacity="0.95"/>
+  <circle cx="88" cy="36" r="5.5" fill="#cf9f3f" fill-opacity="0.72"/>
+  <circle cx="108" cy="36" r="5.5" fill="#a87c2a" fill-opacity="0.5"/>
 
-  <text x="88" y="164" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="52" font-weight="700" fill="#f8fafc" letter-spacing="1">李锦鸿</text>
-  <text x="238" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="30" fill="#7dd3fc" fill-opacity="0.85" letter-spacing="2">Lee</text>
+  <text x="440" y="41" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5a7085" text-anchor="middle" letter-spacing="1.4">leejh2008 @ github : ~</text>
+  <text x="806" y="41" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#3f5468" text-anchor="end" letter-spacing="1">zsh 5.9</text>
 
-  <text x="90" y="196" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="16" fill="#5eead4" letter-spacing="2.5">写 Java 和 C，练算法，做能从零跑起来的界面</text>
+  <rect x="64" y="78" width="4" height="26" rx="2" fill="url(#goldBar)"/>
+  <text x="80" y="98" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#e8b84b">$</text>
+  <text x="100" y="98" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#6fb8d4">whoami</text>
+  <rect x="166" y="85" width="8" height="15" rx="2" fill="#e8b84b">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.44;0.5;0.94;1" dur="1.15s" repeatCount="indefinite"/>
+  </rect>
 
-  <line x1="90" y1="218" x2="470" y2="218" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="64" y="170" font-family="'Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif" font-size="58" font-weight="700" fill="#f7fafd" letter-spacing="3">李锦鸿</text>
+  <text x="314" y="168" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#8fc7e0" letter-spacing="1.5">Lee</text>
 
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5" fill="#93a9c4" letter-spacing="1.5">
-    <text x="90" y="240">Java</text>
-    <text x="140" y="240" fill="#38bdf8">·</text>
-    <text x="156" y="240">C</text>
-    <text x="180" y="240" fill="#38bdf8">·</text>
-    <text x="196" y="240">Swing</text>
-    <text x="256" y="240" fill="#38bdf8">·</text>
-    <text x="272" y="240">Algorithm</text>
+  <line x1="64" y1="188" x2="330" y2="188" stroke="url(#goldFade)" stroke-width="1.4"/>
+
+  <text x="66" y="214" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="19" fill="#9dbccf" letter-spacing="1.2">Java · C · 算法题解 · Swing</text>
+
+  <text x="66" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#e8b84b">$</text>
+  <text x="86" y="248" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#6fb8d4">ls projects/</text>
+  <rect x="194" y="235" width="8" height="15" rx="2" fill="#e8b84b">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.44;0.5;0.94;1" dur="1.15s" begin="0.55s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <rect x="64" y="264" width="182" height="28" rx="14" fill="#4fc3d9" fill-opacity="0.11" stroke="#4fc3d9" stroke-opacity="0.34"/>
+    <text x="155" y="283" font-size="12.5" fill="#a5dcef" text-anchor="middle" letter-spacing="0.4">Java-study-routine</text>
+    <rect x="256" y="264" width="106" height="28" rx="14" fill="#e8b84b" fill-opacity="0.12" stroke="#e8b84b" stroke-opacity="0.44"/>
+    <text x="309" y="283" font-size="12.5" fill="#f0c869" text-anchor="middle" letter-spacing="0.4">C-Practice</text>
   </g>
 
-  <g font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="12">
-    <rect x="656" y="140" width="82" height="27" rx="13.5" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
-    <text x="697" y="158" fill="#7dd3fc" text-anchor="middle">洛谷 / 蓝桥</text>
-    <rect x="748" y="140" width="82" height="27" rx="13.5" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-opacity="0.30"/>
-    <text x="789" y="158" fill="#67e8f9" text-anchor="middle">Swing</text>
-    <rect x="656" y="176" width="82" height="27" rx="13.5" fill="#2dd4bf" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.28"/>
-    <text x="697" y="194" fill="#5eead4" text-anchor="middle">数据结构</text>
-    <rect x="748" y="176" width="82" height="27" rx="13.5" fill="#2dd4bf" fill-opacity="0.10" stroke="#2dd4bf" stroke-opacity="0.28"/>
-    <text x="789" y="194" fill="#5eead4" text-anchor="middle">Git</text>
+  <rect x="470" y="74" width="344" height="212" rx="18" fill="#0a1421" fill-opacity="0.58" stroke="#e8b84b" stroke-opacity="0.18" stroke-width="1"/>
+
+  <text x="496" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#e8b84b" fill-opacity="0.62" letter-spacing="2.2">GOMOKU</text>
+  <g>
+    <circle cx="512" cy="126" r="11" fill="url(#stoneGold)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="561" cy="152" r="11" fill="url(#stoneCyan)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="606" cy="120" r="11" fill="url(#stoneGold)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="154" r="11" fill="url(#stoneCyan)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="697" cy="122" r="11" fill="url(#stoneGold)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="745" cy="148" r="11" fill="url(#stoneCyan)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="3.2s" begin="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="745" cy="148" r="15" fill="none" stroke="#f5d78e" stroke-width="1.3">
+      <animate attributeName="stroke-opacity" values="0.42;0.95;0.42" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="15;17.5;15" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M521 133 Q 542 151 551 151" fill="none" stroke="#e8b84b" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M571 143 Q 592 122 596 121" fill="none" stroke="#4fc3d9" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M616 128 Q 638 152 640 152" fill="none" stroke="#e8b84b" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M660 145 Q 682 124 687 123" fill="none" stroke="#4fc3d9" stroke-opacity="0.15" stroke-width="1"/>
+    <path d="M707 130 Q 730 147 734 147" fill="none" stroke="#e8b84b" stroke-opacity="0.15" stroke-width="1"/>
   </g>
 
-  <rect x="0" y="256" width="880" height="4" fill="url(#bar)" fill-opacity="0.6"/>
+  <line x1="496" y1="178" x2="774" y2="178" stroke="url(#goldFade)" stroke-width="1"/>
+
+  <text x="496" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" fill="#e8b84b" fill-opacity="0.62" letter-spacing="2.2">LINKED LIST</text>
+  <g>
+    <rect x="497" y="216" width="52" height="46" rx="13" fill="url(#nodeFill)" stroke="#2e4459" stroke-width="1.2">
+      <animate attributeName="stroke" values="#2e4459;#e8b84b;#2e4459" keyTimes="0;0.12;0.38" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="514" cy="239" r="4.5" fill="#7dd3fc" fill-opacity="0.9"/>
+    <path d="M528 239 h9" stroke="#4a6480" stroke-width="1.4"/>
+    <path d="M535 235.5 l4 3.5 l-4 3.5" fill="none" stroke="#4a6480" stroke-width="1.4" stroke-linejoin="round"/>
+
+    <rect x="573" y="216" width="52" height="46" rx="13" fill="url(#nodeFill)" stroke="#2e4459" stroke-width="1.2">
+      <animate attributeName="stroke" values="#2e4459;#e8b84b;#2e4459" keyTimes="0;0.12;0.38" dur="4.2s" begin="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="590" cy="239" r="4.5" fill="#7dd3fc" fill-opacity="0.9"/>
+    <path d="M604 239 h9" stroke="#4a6480" stroke-width="1.4"/>
+    <path d="M611 235.5 l4 3.5 l-4 3.5" fill="none" stroke="#4a6480" stroke-width="1.4" stroke-linejoin="round"/>
+
+    <rect x="649" y="216" width="52" height="46" rx="13" fill="url(#nodeFill)" stroke="#2e4459" stroke-width="1.2">
+      <animate attributeName="stroke" values="#2e4459;#e8b84b;#2e4459" keyTimes="0;0.12;0.38" dur="4.2s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="666" cy="239" r="4.5" fill="#7dd3fc" fill-opacity="0.9"/>
+    <path d="M680 239 h9" stroke="#4a6480" stroke-width="1.4"/>
+    <path d="M687 235.5 l4 3.5 l-4 3.5" fill="none" stroke="#4a6480" stroke-width="1.4" stroke-linejoin="round"/>
+
+    <rect x="725" y="216" width="52" height="46" rx="13" fill="url(#nodeFill)" stroke="#2e4459" stroke-width="1.2">
+      <animate attributeName="stroke" values="#2e4459;#f5d78e;#2e4459" keyTimes="0;0.12;0.38" dur="4.2s" begin="2.7s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="742" cy="239" r="4.5" fill="#e8b84b" fill-opacity="0.95"/>
+    <path d="M756 239 h7" stroke="#4a6480" stroke-width="1.4"/>
+    <line x1="763" y1="232" x2="763" y2="246" stroke="#2e4459" stroke-width="2"/>
+
+    <path d="M551 239 C 559 233, 565 245, 573 239" fill="none" stroke="#e8b84b" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="1.4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M627 239 C 635 233, 641 245, 649 239" fill="none" stroke="#e8b84b" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="1.4s" begin="0.3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M703 239 C 711 233, 717 245, 725 239" fill="none" stroke="#e8b84b" stroke-opacity="0.34" stroke-width="1.3" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="1.4s" begin="0.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
 </svg>
